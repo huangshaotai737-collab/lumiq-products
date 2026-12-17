@@ -1,8 +1,8 @@
 "use client";
 
 import { createElement, useState, type ReactNode } from "react";
-import Link from "next/link";
 import Image from "next/image";
+import FriendsChart from "./FriendsChart";
 import library from "./media.json";
 import "./base.css";
 import "./layout.css";
@@ -42,39 +42,9 @@ type Props = { page: string; lang: "en" | "zh" | "ja"; blocks: Block[]; files: R
 type Asset = {
   src?: string;
   contain?: boolean;
-  poster?: string;
   variants?: Record<string, string>;
-  slides?: string[];
 };
 const defaults: Record<string, Asset> = library;
-
-function PhotoStrip({ slides, lang, title }: { slides: string[]; lang: Props["lang"]; title: string }) {
-  const [active, setActive] = useState(0);
-  const labels = {
-    zh: ["上一張", "下一張"],
-    ja: ["前の画像", "次の画像"],
-    en: ["Previous image", "Next image"],
-  }[lang];
-  return (
-    <>
-      <Image fill unoptimized src={slides[active]} alt={title + " " + (active + 1)} />
-      {labels.map((label, i) => (
-        <button
-          key={label}
-          type="button"
-          data-slide={i}
-          aria-label={label}
-          onClick={() => setActive((active + (i ? 1 : -1) + slides.length) % slides.length)}
-        >
-          {i ? "→" : "←"}
-        </button>
-      ))}
-      <span data-layout="count" aria-live="polite">
-        {active + 1} / {slides.length}
-      </span>
-    </>
-  );
-}
 
 const kids = new Set(["tablet", "toy", "print"]);
 function visible(product: string, filter: number) {
@@ -88,22 +58,18 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
   const [thumb, setThumb] = useState(0);
   const [selection, setSelection] = useState(0);
   const [qty, setQty] = useState(1);
-  const [open, setOpen] = useState(0);
 
   const [optionName, setOptionName] = useState("");
   const [galleryBackground, setGalleryBackground] = useState("");
 
   const prefix = "/" + (zh ? "zh-hant" : lang);
 
-  function render(b: Block, key: number, context = { faq: -1, product: page }): ReactNode {
+  function render(b: Block, key: number, context = { product: page }): ReactNode {
     const { kind, index = 0 } = b;
     if (kind === "row" && !visible(b.product!, filter)) return null;
     if (kind === "accessoriesGrid" && filter !== 3) return null;
     const id = b.product ?? context.product;
-    const faq = kind === "faqItem" ? index : context.faq;
-    const expanded = faq === open;
     const media = kind === "mainImage" ? b.media?.replace(/1$/, String(thumb + 1)) : b.media;
-    // A named replacement always wins, including a video replacing a temporary photo strip.
     const asset = media && !files[media] ? defaults[media] : undefined;
     const selected = asset?.variants?.[optionName];
     const source = media ? (files[media] ?? selected ?? asset?.src) : undefined;
@@ -113,26 +79,25 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
       "data-effect": b.effect,
       "data-asset": media,
       "data-fit": asset ? (asset.contain ? "contain" : "cover") : undefined,
-      "data-strip": asset?.slides ? page : undefined,
       "aria-hidden": b.decorative || undefined,
       style: kind === "mainImage" && galleryBackground ? { backgroundImage: galleryBackground } : undefined,
       "aria-label": b.label,
     };
     let value: ReactNode = b.text;
     if (kind === "units") value = qty;
-    if (kind === "sign") value = expanded ? "–" : "+";
+    if (kind === "sign") return <span key={key} {...props} aria-hidden="true" />;
     if (kind === "count") value = thumb + 1 + " / 4";
     if (kind === "brief" && b.text?.includes("-G01")) value = b.text.replace("-G01", "-G0" + (thumb + 1));
     if (kind === "variantLabel" && optionName) value = b.text?.replace(/(: |：).+$/, "$1" + optionName);
-    const children = b.children?.map((part, i) => render(part, i, { faq, product: id }));
+    const children = b.children?.map((part, i) => render(part, i, { product: id }));
     let body: ReactNode = (
       <>
         {value}
         {children}
       </>
     );
-    if (asset?.slides) {
-      body = <PhotoStrip slides={asset.slides} lang={lang} title={page} />;
+    if (media && !source && (media === "TOY-B01" || media === "TAB-B06")) {
+      body = <FriendsChart lang={lang} toy={media === "TOY-B01"} />;
     } else if (media && source) {
       body = (
         <>
@@ -142,7 +107,6 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
               controls
               playsInline
               preload="metadata"
-              poster={asset?.poster}
               src={source}
               aria-label={page}
             />
@@ -161,12 +125,20 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
     }
     if (kind === "faqItem")
       return (
-        <div key={key} {...props}>
+        <details key={key} {...props} name="catalog-faq" open={index === 0}>
           {body}
-          <p id={"answer-" + index} data-layout="answer" hidden={!expanded}>
-            {b.answer}
-          </p>
-        </div>
+          <p data-layout="answer">{b.answer}</p>
+        </details>
+      );
+    if (kind === "question") return <summary key={key} {...props}>{body}</summary>;
+    if (kind === "filters") return <div key={key} id="catalog" {...props}>{body}</div>;
+    if (kind === "detail") return <span key={key} {...props}>{body}</span>;
+    if (kind === "filter" && (index === 3 || (index === 0 && page === "friends")))
+      return (
+        <a key={key} {...props} aria-current={filter === index ? "page" : undefined}
+          href={prefix + "/products" + (index === 3 ? "/friends" : "") + "#catalog"}>
+          {body}
+        </a>
       );
     if (kind === "form")
       return (
@@ -199,18 +171,17 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
           {body}
         </a>
       );
-    const dest = kind === "compareRow" ? id : b.to;
+    const dest = kind === "compareRow" || kind === "row" ? id : b.to;
     if (dest !== undefined) {
       const url = dest.startsWith("/") ? dest : "/products" + (dest ? "/" + dest : "");
       return (
-        <Link
+        <a
           key={key}
           {...props}
           href={(dest.startsWith("/") ? "https://www.lumiq.studio" : "") + prefix + url}
-          prefetch={false}
         >
           {body}
-        </Link>
+        </a>
       );
     }
     if (kind === "filter")
@@ -285,18 +256,6 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
     if (kind === "add")
       return (
         <button key={key} {...props} disabled>
-          {body}
-        </button>
-      );
-    if (kind === "question")
-      return (
-        <button
-          key={key}
-          {...props}
-          aria-expanded={expanded}
-          aria-controls={"answer-" + faq}
-          onClick={() => setOpen(expanded ? -1 : faq)}
-        >
           {body}
         </button>
       );

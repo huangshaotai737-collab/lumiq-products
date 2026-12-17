@@ -3,7 +3,7 @@
     "src": "/assets/tablet-detail/generated/tablet-active-story-time-back-muted-20261001.png"
   },
   "PRD-02": {
-    "src": "/assets/home-collection-20261207/zh-hant-care.webp"
+    "src": "/product-assets/library/hd-zh-hant-care.webp"
   },
   "PRD-03": {
     "src": "/assets/western-scenes-20260908/ola-go-schoolbag-v2.webp"
@@ -48,10 +48,6 @@
     "src": "/assets/tablet-detail/original-20260915/tablet-hero-original-transparent.png",
     "contain": true
   },
-  "TAB-V01": {
-    "src": "/assets/tablet-detail/videos-20261201/imagime-720p.mp4",
-    "poster": "/assets/tablet-detail/videos-20261201/imagime-720p-poster.jpg"
-  },
   "TAB-B01": {
     "src": "/product-assets/library/concept-family-0.webp"
   },
@@ -75,10 +71,10 @@
     "src": "/product-assets/library/concept-learn-2.webp"
   },
   "TAB-X01": {
-    "src": "/product-assets/library/concept-learn-0.webp"
+    "src": "/product-assets/library/hd-concept-learn-0.webp"
   },
   "TAB-X02": {
-    "src": "/product-assets/library/concept-learn-1.webp"
+    "src": "/product-assets/library/hd-concept-learn-1.webp"
   },
   "TAB-X03": {
     "src": "/assets/product-scenes-20261103/tablet-stages.webp"
@@ -106,10 +102,6 @@
     "src": "/assets/ola-go-detail/cutout-20261202/ola-and-go-transparent.png",
     "contain": true
   },
-  "OLA-V01": {
-    "src": "/assets/ola-detail/projection-video-20261126/projection-reveal-orbit.mp4",
-    "poster": "/assets/ola-detail/video-20261126/character-poster.jpg"
-  },
   "OLA-B01a": {
     "src": "/product-assets/library/concept-ola-0.webp"
   },
@@ -132,13 +124,13 @@
     "src": "/product-assets/library/deck-7.webp"
   },
   "OLA-B06": {
-    "src": "/product-assets/library/deck-11.webp"
+    "src": "/product-assets/library/hd-deck-11.webp"
   },
   "OLA-B07": {
-    "src": "/product-assets/library/deck-18.webp"
+    "src": "/product-assets/library/hd-deck-18.webp"
   },
   "OLA-B08": {
-    "src": "/product-assets/library/concept-ola-3.webp"
+    "src": "/product-assets/library/hd-concept-ola-3.webp"
   },
   "OLA-B09": {
     "src": "/product-assets/library/deck-10.webp"
@@ -161,10 +153,6 @@
   },
   "OGO-G04": {
     "src": "/assets/product-scenes-20261103/olago-avatar-display.webp"
-  },
-  "OGO-V01": {
-    "src": "/assets/ola-go-detail/transfer-video-20261208/ola-to-go-transfer-4s-v4.mp4",
-    "poster": "/assets/ola-go-detail/transfer-video-20261208/ola-to-go-transfer-poster.png"
   },
   "OGO-B01a": {
     "src": "/assets/ola-go-detail/generated/ola-go-weather-walk-v2.png"
@@ -217,10 +205,6 @@
     "src": "/product-assets/library/deck-118.webp",
     "contain": true
   },
-  "ORB-V01": {
-    "src": "/assets/orb-detail/recipe-video-20261201/recipe-ui-1080p.mp4",
-    "poster": "/assets/orb-detail/recipe-video-20261201/recipe-poster.png"
-  },
   "ORB-B01": {
     "src": "/product-assets/library/intro-102.webp"
   },
@@ -258,19 +242,11 @@
   "BND-G04": {
     "src": "/product-assets/library/intro-116.webp"
   },
-  "BND-V01": {
-    "slides": [
-      "/product-assets/library/intro-117.webp",
-      "/product-assets/library/intro-116.webp",
-      "/product-assets/library/concept-band-2.webp",
-      "/product-assets/library/concept-band-3.webp"
-    ]
-  },
   "BND-B01": {
-    "src": "/product-assets/library/concept-band-0.webp"
+    "src": "/product-assets/library/hd-concept-band-0.webp"
   },
   "BND-B02": {
-    "src": "/product-assets/library/concept-band-1.webp"
+    "src": "/product-assets/library/hd-concept-band-1.webp"
   },
   "BND-B03": {
     "src": "/product-assets/library/concept-band-2.webp"
@@ -283,33 +259,23 @@
     "contain": true
   },
   "TOY-G01": {
-    "src": "/assets/companions-20261205/lumi.webp",
+    "src": "/product-assets/library/hd-lumi.webp",
     "variants": {
-      "KABI": "/assets/companions-20261205/kabi.webp",
-      "BRAVE": "/assets/companions-20261205/brave.webp"
+      "KABI": "/product-assets/library/hd-kabi.webp",
+      "BRAVE": "/product-assets/library/hd-brave.webp"
     }
   },
   "TOY-G02": {
-    "src": "/assets/companions-20261205/nana.webp"
+    "src": "/product-assets/library/hd-nana.webp"
   },
   "TOY-G03": {
-    "src": "/assets/companions-20261205/nini.webp"
+    "src": "/product-assets/library/hd-nini.webp"
   },
   "TOY-G04": {
-    "src": "/assets/companions-20261205/bobo.webp"
-  },
-  "TOY-V01": {
-    "slides": [
-      "/assets/companions-20261205/lumi.webp",
-      "/assets/companions-20261205/nini.webp",
-      "/assets/companions-20261205/nana.webp",
-      "/assets/companions-20261205/kabi.webp",
-      "/assets/companions-20261205/brave.webp",
-      "/assets/companions-20261205/bobo.webp"
-    ]
+    "src": "/product-assets/library/hd-bobo.webp"
   },
   "TOY-B02": {
-    "src": "/product-assets/library/concept-toy-1.webp"
+    "src": "/product-assets/library/hd-concept-toy-1.webp"
   },
   "TOY-B03": {
     "src": "/product-assets/library/concept-toy-2.webp"
@@ -329,10 +295,6 @@
   },
   "PRT-G04": {
     "src": "/assets/print-detail/scenes-16x9-20261201/pages.webp"
-  },
-  "PRT-V01": {
-    "src": "/assets/print-detail/videos-20261201/imagime-story-r3-720p.mp4",
-    "poster": "/assets/print-detail/videos-20261201/imagime-story-r2-poster.png"
   },
   "PRT-B01": {
     "src": "/assets/print-detail/scenes-wide-20261201/tablet-book.webp"
@@ -421,5 +383,11 @@
   },
   "ACC-04-C02": {
     "src": "/product-assets/library/concept-family-3.webp"
+  },
+  "TAB-B09": {
+    "src": "/product-assets/library/hd-storytime.webp"
+  },
+  "OLA-X01": {
+    "src": "/product-assets/library/hd-storytime.webp"
   }
 }

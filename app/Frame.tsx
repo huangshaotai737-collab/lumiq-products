@@ -42,8 +42,31 @@ export function Frame({
       />
     </a>
   );
-  const links = ["", "/products", "/story", "/plans", "/members", "/faq"].map((v, i) => (
-    <a key={v} href={href("/" + locale + v)} aria-current={i === 1 ? "page" : undefined}>
+  const [all, friends, ...accessories] = {
+    ja: ["すべての製品", "LUMIQ Friends グッズ", "OlaGo ぬいぐるみポーチ", "トランプ", "コレクションカード", "きもちカード"],
+    "zh-hant": ["全部產品", "LUMIQ Friends 配件", "OlaGo 娃包", "撲克牌", "收藏卡", "情緒卡"],
+    en: ["All products", "LUMIQ Friends accessories", "OlaGo Plush Pouch", "Playing Cards", "Collector Cards", "Emotion Cards"],
+  }[locale];
+  const directory = [
+    ["", all], ["tablet", "LumiqTablet"], ["ola", "LumiqOla"], ["ola-go", "LumiqOlaGo"],
+    ["nest", "LumiqOrb"], ["band", "LumiqBand"], ["toy", "LumiqToy"], ["print", "LumiqPrint"],
+    ["friends", friends], ["friends/pouch", accessories[0]], ["friends/playing-cards", accessories[1]],
+    ["friends/collector-cards", accessories[2]], ["friends/emotion-cards", accessories[3]],
+  ].map(([slug, label]) => (
+    <a key={slug} href={home + (slug ? "/" + slug : "")} aria-current={path === slug ? "page" : undefined}>
+      {label}
+    </a>
+  ));
+  const links = ["", "/products", "/story", "/plans", "/members", "/faq"].map((v, i) => i === 1 ? (
+    <span className="catalog-nav" key={v}>
+      <a href={home} aria-current="location">{text[i]}</a>
+      <details>
+        <summary aria-label={all}>▾</summary>
+        <div>{directory}</div>
+      </details>
+    </span>
+  ) : (
+    <a key={v} href={href("/" + locale + v)}>
       {text[i]}
     </a>
   ));
@@ -81,7 +104,7 @@ export function Frame({
         ].map(([start, end, label]) => (
           <div key={start}>
             <strong>{text[label]}</strong>
-            {info.links.slice(start, end).map(([title, url]) => (
+            {start === 0 ? directory : info.links.slice(start, end).map(([title, url]) => (
               <a key={url} href={href(url)}>
                 {title}
               </a>

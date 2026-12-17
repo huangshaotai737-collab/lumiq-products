@@ -61,7 +61,7 @@
       {"kind": "play", "tag": "div", "decorative": true, "children": [
         {"kind": "triangle", "tag": "span"}
       ]},
-      {"kind": "videoCaption", "tag": "span", "text": "製品イメージ"}
+      {"kind": "videoCaption", "tag": "span", "text": "VIDEO PLACEHOLDER · LumiqOlaGo"}
     ]}
   ]},
   {"kind": "chapters", "tag": "section", "children": [

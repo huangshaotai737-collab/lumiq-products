@@ -12,4 +12,17 @@
 
 ## 维护
 
-页面内容位于 `components/product-catalog/copy`，默认素材映射在 `components/product-catalog/media.json`。在 `public/product-assets` 放入同编号的文件后重新构建即可覆盖默认素材，如 `PRD-01.webp`。同编号只保留一种格式。Band 和 Toy 的轮播可分别用 `BND-V01.mp4` 和 `TOY-V01.mp4` 替换。library 下名称以 concept- 开头的图片是 AI 示意图。
+页面内容位于 `components/product-catalog/copy`，默认素材映射在 `components/product-catalog/media.json`。在 `public/product-assets` 放入同编号的文件后重新构建即可覆盖默认素材，如 `PRD-01.webp`。同编号只保留一种格式。
+视频区沿用设计稿的播放图标与占位文案。没有视频文件时不加载播放器。以后在 public/product-assets 放入下表中的文件并重新部署即可启用，也可用同名 webm 文件。
+
+| 产品 | 文件 |
+| --- | --- |
+| Tablet | TAB-V01.mp4 |
+| Ola | OLA-V01.mp4 |
+| OlaGo | OGO-V01.mp4 |
+| Orb | ORB-V01.mp4 |
+| Band | BND-V01.mp4 |
+| Toy | TOY-V01.mp4 |
+| Print | PRT-V01.mp4 |
+
+library 下名称以 concept- 或 hd- 开头的图片含 AI 生成或重绘内容，产品细节、屏幕文字等以品牌方最终素材为准。Friends 配件入口为 /ja/products/friends，替换语言前缀可切换到其他语言。

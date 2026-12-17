@@ -2,7 +2,7 @@
   background: white;
   color: #1e1a2f;
 }
-.lq-catalog [data-kind="filter"][aria-pressed="true"] {
+.lq-catalog [data-kind="filter"]:is([aria-pressed="true"], [aria-current="page"]) {
   background: #1e1a2f;
   color: white;
 }
@@ -57,7 +57,7 @@
 .lq-catalog [data-kind="question"]:hover {
   color: #5b3fd1;
 }
-.lq-catalog a:is([data-kind="detail"], [data-kind="learn"], [data-kind="help"], [data-kind="vip"]) {
+.lq-catalog :is([data-kind="detail"], [data-kind="learn"], [data-kind="help"], [data-kind="vip"]) {
   display: inline-block;
   line-height: normal;
   letter-spacing: normal;
@@ -154,30 +154,17 @@
   > img {
   padding: 5%;
 }
-.lq-catalog [data-strip] > button {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 44px;
-  height: 44px;
-  line-height: 1;
-  font-size: 22px;
-  border-radius: 50%;
-  background: #fffffff2;
-  box-shadow: 0 2px 14px #1e1a2f22;
-  color: #1e1a2f;
-}
-.lq-catalog [data-slide="0"] {
-  left: 4%;
-}
-.lq-catalog [data-slide="1"] {
-  right: 4%;
-}
-.lq-catalog [data-strip] > [data-layout="count"] {
-  position: absolute;
-  bottom: 5%;
-  color: #1e1a2f;
-}
+
+.lq-catalog #catalog, .lq-catalog [data-kind="faqItem"] { scroll-margin-top: 110px; }
+.lq-catalog [data-kind="question"] { cursor: pointer; list-style: none; }
+.lq-catalog [data-kind="question"]::-webkit-details-marker { display: none; }
+.lq-catalog [data-kind="sign"]::before { content: "+"; }
+.lq-catalog details[open] [data-kind="sign"]::before { content: "–"; }
+.lq-catalog :is(a, summary, button):focus-visible { outline: 3px solid #6542ce; outline-offset: 3px; }
+.lq-catalog [data-kind="row"]:is(:hover, :focus-visible) [data-kind="detail"] { background: #5b3fd1; }
+.lq-catalog [data-kind="filter"] { line-height: normal; text-align: center; }
+.lq-catalog [data-kind="video"] [data-kind="play"] { cursor: default; }
+.lq-catalog [data-asset^="TOY-G"] > img { object-fit: contain; background: #fbe8d9; }
 .lumiq-root main.lq-catalog.lq-catalog[lang="ja"] {
   font-family: "Catalogue DM", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
   line-break: strict;
@@ -212,3 +199,35 @@
   text-wrap: balance;
   word-break: keep-all;
 }
+.lq-catalog [data-layout="illustration3"]:has(.friends-chart) {
+  padding: 10px; background: #fcf0e0; align-items: center;
+}
+.lq-catalog .friends-chart {
+  width: 100%; border: 1px solid #d9b77c; border-radius: 23px;
+  text-align: center; font: 15px/1.4 Georgia, serif;
+  color: #50311d; padding: 12px; box-sizing: border-box;
+}
+.friends-chart strong { letter-spacing: .35em; }
+.lq-catalog .friends-chart h4 { font-size: clamp(18px, 2vw, 26px); font-weight: bold; }
+.lq-catalog .friends-chart .portraits {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 14px;
+}
+.lq-catalog .friends-chart[data-toy="true"] .portraits { grid-template-columns: repeat(2,1fr); }
+.friends-chart .portraits > div {
+  display: flex; align-items: center; flex-direction: column;
+  border: 1px solid #e8cca5; padding: 5px 4px 9px; border-radius: 12px;
+}
+.friends-chart .portraits img { width: 100%; height: 125px; object-fit: contain; mix-blend-mode: multiply; }
+.friends-chart[data-toy="true"] .portraits img { height: 100px; }
+.friends-chart .portraits small { font: 600 13px/1.4 system-ui,sans-serif; }
+.lq-catalog .friends-chart .portraits span { font-size: 13px; margin: 3px 0; }
+@media (max-width: 580px) {
+  .lq-catalog .friends-chart .portraits { grid-template-columns: repeat(2,1fr); gap: 6px; }
+  .friends-chart .portraits img { height: 90px; }
+  .lq-catalog .friends-chart { padding: 9px; }
+}
+.friends-chart .portraits img {
+  width: min(100%, 156px);
+  mask-image: radial-gradient(ellipse closest-side, black 83%, transparent 100%);
+}
+.friends-chart[data-toy="true"] .portraits img { width: min(100%, 125px); }
