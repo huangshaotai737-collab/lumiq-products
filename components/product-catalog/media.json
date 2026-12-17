@@ -1,0 +1,425 @@
+{
+  "PRD-01": {
+    "src": "/assets/tablet-detail/generated/tablet-active-story-time-back-muted-20261001.png"
+  },
+  "PRD-02": {
+    "src": "/assets/home-collection-20261207/zh-hant-care.webp"
+  },
+  "PRD-03": {
+    "src": "/assets/western-scenes-20260908/ola-go-schoolbag-v2.webp"
+  },
+  "PRD-04": {
+    "src": "/assets/nest-detail/generated/nest-family-kitchen-v2.png"
+  },
+  "PRD-05": {
+    "src": "/product-assets/library/intro-116.webp"
+  },
+  "PRD-06": {
+    "src": "/product-assets/library/concept-toy-0.webp"
+  },
+  "PRD-07": {
+    "src": "/assets/print-detail/scenes-wide-20261201/bookshelf.webp"
+  },
+  "ACC-01-CARD": {
+    "src": "/product-assets/library/concept-pouch-0.webp"
+  },
+  "ACC-02-CARD": {
+    "src": "/product-assets/library/concept-cards-0.webp"
+  },
+  "ACC-03-CARD": {
+    "src": "/product-assets/library/concept-cards-1.webp"
+  },
+  "ACC-04-CARD": {
+    "src": "/product-assets/library/concept-cards-2.webp"
+  },
+  "TAB-G01": {
+    "src": "/product-assets/library/deck-9.webp",
+    "contain": true
+  },
+  "TAB-G02": {
+    "src": "/assets/tablet-detail/original-20260915/tablet-three-quarter-transparent.png",
+    "contain": true
+  },
+  "TAB-G03": {
+    "src": "/assets/tablet-detail/branching-20261201/forest-tablet.png",
+    "contain": true
+  },
+  "TAB-G04": {
+    "src": "/assets/tablet-detail/original-20260915/tablet-hero-original-transparent.png",
+    "contain": true
+  },
+  "TAB-V01": {
+    "src": "/assets/tablet-detail/videos-20261201/imagime-720p.mp4",
+    "poster": "/assets/tablet-detail/videos-20261201/imagime-720p-poster.jpg"
+  },
+  "TAB-B01": {
+    "src": "/product-assets/library/concept-family-0.webp"
+  },
+  "TAB-B02": {
+    "src": "/product-assets/library/deck-251.webp",
+    "contain": true
+  },
+  "TAB-B03": {
+    "src": "/product-assets/library/concept-family-1.webp"
+  },
+  "TAB-B04": {
+    "src": "/product-assets/library/deck-5.webp"
+  },
+  "TAB-B05": {
+    "src": "/assets/tablet-detail/five-ways/imagime-v1.jpg"
+  },
+  "TAB-B07": {
+    "src": "/assets/tablet-detail/adfree-20261201/side-reading.png"
+  },
+  "TAB-B08": {
+    "src": "/product-assets/library/concept-learn-2.webp"
+  },
+  "TAB-X01": {
+    "src": "/product-assets/library/concept-learn-0.webp"
+  },
+  "TAB-X02": {
+    "src": "/product-assets/library/concept-learn-1.webp"
+  },
+  "TAB-X03": {
+    "src": "/assets/product-scenes-20261103/tablet-stages.webp"
+  },
+  "TAB-X04": {
+    "src": "/product-assets/library/deck-17.webp"
+  },
+  "TAB-S01": {
+    "src": "/assets/print-detail/specifications-20261201/book-angle-reference.png",
+    "contain": true
+  },
+  "OLA-G01": {
+    "src": "/assets/ola-detail/features-20261120/projection.png",
+    "contain": true
+  },
+  "OLA-G02": {
+    "src": "/assets/ola-detail/features-20261120/voice-front.png",
+    "contain": true
+  },
+  "OLA-G03": {
+    "src": "/product-assets/library/deck-220.webp",
+    "contain": true
+  },
+  "OLA-G04": {
+    "src": "/assets/ola-go-detail/cutout-20261202/ola-and-go-transparent.png",
+    "contain": true
+  },
+  "OLA-V01": {
+    "src": "/assets/ola-detail/projection-video-20261126/projection-reveal-orbit.mp4",
+    "poster": "/assets/ola-detail/video-20261126/character-poster.jpg"
+  },
+  "OLA-B01a": {
+    "src": "/product-assets/library/concept-ola-0.webp"
+  },
+  "OLA-B01b": {
+    "src": "/product-assets/library/concept-ola-1.webp"
+  },
+  "OLA-B01c": {
+    "src": "/product-assets/library/concept-ola-2.webp"
+  },
+  "OLA-B02": {
+    "src": "/assets/ola-scenes-20261124/conversation.webp"
+  },
+  "OLA-B03": {
+    "src": "/assets/ola-scenes-20261126/conversation-neutral.png"
+  },
+  "OLA-B04": {
+    "src": "/product-assets/library/deck-22.webp"
+  },
+  "OLA-B05": {
+    "src": "/product-assets/library/deck-7.webp"
+  },
+  "OLA-B06": {
+    "src": "/product-assets/library/deck-11.webp"
+  },
+  "OLA-B07": {
+    "src": "/product-assets/library/deck-18.webp"
+  },
+  "OLA-B08": {
+    "src": "/product-assets/library/concept-ola-3.webp"
+  },
+  "OLA-B09": {
+    "src": "/product-assets/library/deck-10.webp"
+  },
+  "OLA-S01": {
+    "src": "/assets/home-interactive/go.webp",
+    "contain": true
+  },
+  "OGO-G01": {
+    "src": "/assets/ola-go-detail/videos-720p-20261201/dock-front-flash-transparent.png",
+    "contain": true
+  },
+  "OGO-G02": {
+    "src": "/assets/ola-go-detail/videos-20261201/weather-transparent.png",
+    "contain": true
+  },
+  "OGO-G03": {
+    "src": "/assets/ola-go-detail/videos-20261201/dock-transparent.png",
+    "contain": true
+  },
+  "OGO-G04": {
+    "src": "/assets/product-scenes-20261103/olago-avatar-display.webp"
+  },
+  "OGO-V01": {
+    "src": "/assets/ola-go-detail/transfer-video-20261208/ola-to-go-transfer-4s-v4.mp4",
+    "poster": "/assets/ola-go-detail/transfer-video-20261208/ola-to-go-transfer-poster.png"
+  },
+  "OGO-B01a": {
+    "src": "/assets/ola-go-detail/generated/ola-go-weather-walk-v2.png"
+  },
+  "OGO-B01b": {
+    "src": "/assets/ola-go-detail/scenes-wide-20261201/weather.png"
+  },
+  "OGO-B01c": {
+    "src": "/assets/product-scenes-20261103/olago-outdoor.webp"
+  },
+  "OGO-B02": {
+    "src": "/product-assets/library/deck-23.webp"
+  },
+  "OGO-B03": {
+    "src": "/assets/ola-go-detail/scenes-wide-20261201/outdoor.png"
+  },
+  "OGO-B04": {
+    "src": "/product-assets/library/deck-33.webp"
+  },
+  "OGO-B05": {
+    "src": "/product-assets/library/concept-learn-3.webp"
+  },
+  "OGO-B06": {
+    "src": "/assets/product-scenes-20261103/olago-avatar-display.webp",
+    "contain": true
+  },
+  "OGO-B07": {
+    "src": "/product-assets/library/deck-26.webp"
+  },
+  "OGO-B08": {
+    "src": "/product-assets/library/deck-4.webp"
+  },
+  "OGO-S01": {
+    "src": "/assets/ola-detail/features-20261120/voice-front.png",
+    "contain": true
+  },
+  "ORB-G01": {
+    "src": "/product-assets/library/concept-orb-white.webp",
+    "contain": true
+  },
+  "ORB-G02": {
+    "src": "/assets/web/nest15-oak-front.webp",
+    "contain": true
+  },
+  "ORB-G03": {
+    "src": "/assets/web/nest15-rear.webp",
+    "contain": true
+  },
+  "ORB-G04": {
+    "src": "/product-assets/library/deck-118.webp",
+    "contain": true
+  },
+  "ORB-V01": {
+    "src": "/assets/orb-detail/recipe-video-20261201/recipe-ui-1080p.mp4",
+    "poster": "/assets/orb-detail/recipe-video-20261201/recipe-poster.png"
+  },
+  "ORB-B01": {
+    "src": "/product-assets/library/intro-102.webp"
+  },
+  "ORB-B02a": {
+    "src": "/product-assets/library/intro-106.webp"
+  },
+  "ORB-B02b": {
+    "src": "/product-assets/library/intro-105.webp"
+  },
+  "ORB-B02c": {
+    "src": "/product-assets/library/concept-family-2.webp"
+  },
+  "ORB-B03": {
+    "src": "/assets/orb-detail/checkin-video-20261208/checkin-poster.png",
+    "contain": true
+  },
+  "ORB-B04": {
+    "src": "/product-assets/library/intro-103.webp"
+  },
+  "ORB-S01": {
+    "src": "/product-assets/library/intro-118.webp",
+    "contain": true
+  },
+  "BND-G01": {
+    "src": "/product-assets/library/intro-118.webp",
+    "contain": true
+  },
+  "BND-G02": {
+    "src": "/product-assets/library/intro-120.webp",
+    "contain": true
+  },
+  "BND-G03": {
+    "src": "/product-assets/library/intro-117.webp"
+  },
+  "BND-G04": {
+    "src": "/product-assets/library/intro-116.webp"
+  },
+  "BND-V01": {
+    "slides": [
+      "/product-assets/library/intro-117.webp",
+      "/product-assets/library/intro-116.webp",
+      "/product-assets/library/concept-band-2.webp",
+      "/product-assets/library/concept-band-3.webp"
+    ]
+  },
+  "BND-B01": {
+    "src": "/product-assets/library/concept-band-0.webp"
+  },
+  "BND-B02": {
+    "src": "/product-assets/library/concept-band-1.webp"
+  },
+  "BND-B03": {
+    "src": "/product-assets/library/concept-band-2.webp"
+  },
+  "BND-B04": {
+    "src": "/product-assets/library/concept-band-3.webp"
+  },
+  "BND-S01": {
+    "src": "/assets/web/nest15-oak-angle.webp",
+    "contain": true
+  },
+  "TOY-G01": {
+    "src": "/assets/companions-20261205/lumi.webp",
+    "variants": {
+      "KABI": "/assets/companions-20261205/kabi.webp",
+      "BRAVE": "/assets/companions-20261205/brave.webp"
+    }
+  },
+  "TOY-G02": {
+    "src": "/assets/companions-20261205/nana.webp"
+  },
+  "TOY-G03": {
+    "src": "/assets/companions-20261205/nini.webp"
+  },
+  "TOY-G04": {
+    "src": "/assets/companions-20261205/bobo.webp"
+  },
+  "TOY-V01": {
+    "slides": [
+      "/assets/companions-20261205/lumi.webp",
+      "/assets/companions-20261205/nini.webp",
+      "/assets/companions-20261205/nana.webp",
+      "/assets/companions-20261205/kabi.webp",
+      "/assets/companions-20261205/brave.webp",
+      "/assets/companions-20261205/bobo.webp"
+    ]
+  },
+  "TOY-B02": {
+    "src": "/product-assets/library/concept-toy-1.webp"
+  },
+  "TOY-B03": {
+    "src": "/product-assets/library/concept-toy-2.webp"
+  },
+  "TOY-B04": {
+    "src": "/product-assets/library/concept-toy-3.webp"
+  },
+  "PRT-G01": {
+    "src": "/assets/print-detail/specifications-20261201/book-angle-reference.png",
+    "contain": true
+  },
+  "PRT-G02": {
+    "src": "/assets/print-detail/consistent-20260907/craft.webp"
+  },
+  "PRT-G03": {
+    "src": "/assets/print-detail/videos-20261201/imagime-story-r2-poster.png"
+  },
+  "PRT-G04": {
+    "src": "/assets/print-detail/scenes-16x9-20261201/pages.webp"
+  },
+  "PRT-V01": {
+    "src": "/assets/print-detail/videos-20261201/imagime-story-r3-720p.mp4",
+    "poster": "/assets/print-detail/videos-20261201/imagime-story-r2-poster.png"
+  },
+  "PRT-B01": {
+    "src": "/assets/print-detail/scenes-wide-20261201/tablet-book.webp"
+  },
+  "PRT-B02": {
+    "src": "/product-assets/library/deck-32.webp"
+  },
+  "PRT-B03": {
+    "src": "/assets/print-detail/scenes-wide-20261201/bookshelf.webp"
+  },
+  "PRT-B04": {
+    "src": "/assets/print-detail/consistent-20260907/gift.webp"
+  },
+  "PRT-S01": {
+    "src": "/assets/home-products-refined-20260907/tablet-pair.webp",
+    "contain": true
+  },
+  "ACC-01-G01": {
+    "src": "/product-assets/library/concept-pouch-0.webp"
+  },
+  "ACC-01-G02": {
+    "src": "/product-assets/library/concept-pouch-1.webp"
+  },
+  "ACC-01-G03": {
+    "src": "/product-assets/library/concept-pouch-2.webp"
+  },
+  "ACC-01-G04": {
+    "src": "/product-assets/library/concept-pouch-3.webp"
+  },
+  "ACC-01-C01": {
+    "src": "/product-assets/library/concept-pouch-2.webp"
+  },
+  "ACC-01-C02": {
+    "src": "/product-assets/library/concept-pouch-3.webp"
+  },
+  "ACC-02-G01": {
+    "src": "/product-assets/library/concept-cards-0.webp"
+  },
+  "ACC-02-G02": {
+    "src": "/product-assets/library/concept-boxed-0.webp"
+  },
+  "ACC-02-G03": {
+    "src": "/product-assets/library/concept-boxed-1.webp"
+  },
+  "ACC-02-G04": {
+    "src": "/product-assets/library/concept-cards-3.webp"
+  },
+  "ACC-02-C01": {
+    "src": "/product-assets/library/concept-cards-3.webp"
+  },
+  "ACC-02-C02": {
+    "src": "/product-assets/library/concept-boxed-1.webp"
+  },
+  "ACC-03-G01": {
+    "src": "/product-assets/library/concept-cards-1.webp"
+  },
+  "ACC-03-G02": {
+    "src": "/product-assets/library/concept-boxed-3.webp"
+  },
+  "ACC-03-G03": {
+    "src": "/product-assets/library/concept-scenes-0.webp"
+  },
+  "ACC-03-G04": {
+    "src": "/product-assets/library/concept-scenes-1.webp"
+  },
+  "ACC-03-C01": {
+    "src": "/product-assets/library/concept-scenes-0.webp"
+  },
+  "ACC-03-C02": {
+    "src": "/product-assets/library/concept-scenes-1.webp"
+  },
+  "ACC-04-G01": {
+    "src": "/product-assets/library/concept-cards-2.webp"
+  },
+  "ACC-04-G02": {
+    "src": "/product-assets/library/concept-boxed-2.webp"
+  },
+  "ACC-04-G03": {
+    "src": "/product-assets/library/concept-scenes-2.webp"
+  },
+  "ACC-04-G04": {
+    "src": "/product-assets/library/concept-family-3.webp"
+  },
+  "ACC-04-C01": {
+    "src": "/product-assets/library/concept-scenes-2.webp"
+  },
+  "ACC-04-C02": {
+    "src": "/product-assets/library/concept-family-3.webp"
+  }
+}
