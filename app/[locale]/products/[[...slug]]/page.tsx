@@ -1,23 +1,8 @@
 import { notFound } from "next/navigation";
 import ProductRoute from "@/components/product-catalog/ProductRoute";
 import { Frame } from "@/app/Frame";
+import { routes } from "@/components/product-catalog/routes";
 
-const routes = {
-  "": "overview",
-  friends: "friends",
-  tablet: "tablet",
-  ola: "ola",
-  "ola-go": "ola-go",
-  nest: "nest",
-  orb: "nest",
-  print: "print",
-  toy: "toy",
-  band: "band",
-  "friends/pouch": "pouch",
-  "friends/playing-cards": "playing-cards",
-  "friends/collector-cards": "collector-cards",
-  "friends/emotion-cards": "emotion-cards",
-};
 export const dynamicParams = false;
 export function generateStaticParams() {
   return ["ja", "zh-hant", "en"].flatMap((locale) =>

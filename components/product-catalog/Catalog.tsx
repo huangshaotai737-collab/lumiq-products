@@ -3,6 +3,7 @@
 import { createElement, useMemo, useState, type ReactNode } from "react";
 import Image from "next/image";
 import FriendsChart from "./FriendsChart";
+import { routes } from "./routes";
 import library from "./media.json";
 import "./base.css";
 import "./layout.css";
@@ -185,21 +186,11 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
         </button>
       );
     if (kind === "consent") return null;
-    if (kind === "vip")
-      return (
-        <a key={key} {...props} href={b.to} target="_blank" rel="noopener noreferrer">
-          {body}
-        </a>
-      );
     const dest = kind === "compareRow" || kind === "row" ? id : b.to;
     if (dest !== undefined) {
-      const url = dest.startsWith("/") ? dest : "/products" + (dest ? "/" + dest : "");
+      if (!Object.hasOwn(routes, dest)) return <span key={key} {...props}>{body}</span>;
       return (
-        <a
-          key={key}
-          {...props}
-          href={(dest.startsWith("/") ? "https://www.lumiq.studio" : "") + prefix + url}
-        >
+        <a key={key} {...props} href={prefix + "/products" + (dest ? "/" + dest : "")}>
           {body}
         </a>
       );

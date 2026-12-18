@@ -314,7 +314,7 @@
       ]}
     ]},
     {"kind": "rule", "tag": "div", "variant": "rule2"},
-    {"kind": "help", "tag": "button", "to": "/contact", "text": "還有其他問題嗎？"}
+    {"kind": "help", "tag": "span", "text": "還有其他問題嗎？"}
   ]},
   {"kind": "related", "tag": "section", "children": [
     {"kind": "relatedWrap", "tag": "div", "children": [

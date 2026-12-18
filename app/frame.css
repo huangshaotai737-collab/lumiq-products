@@ -94,6 +94,10 @@ video {
   padding: 12px;
   box-shadow: 0 14px 44px #17263826;
 }
+.static-label {
+  cursor: default;
+}
+.topbar details .static-label,
 .topbar details a {
   padding: 11px 18px;
 }
@@ -115,6 +119,7 @@ video {
   color: #525769;
 }
 .bottom a,
+.bottom .static-label,
 .bottom strong {
   display: block;
   padding: 4px 0;

@@ -29,8 +29,11 @@ export function Frame({
   const text = nav[locale],
     info = footer[locale],
     home = "/" + locale + "/products";
-  const href = (url: string) =>
-    url.startsWith(home) || url.startsWith("https://") ? url : "https://www.lumiq.studio" + url;
+  const footerSections = [
+    { heading: text[8], items: info.company },
+    { heading: text[6], items: info.legal },
+    { heading: text[7], items: info.social },
+  ];
   const logo = (
     <a href={home}>
       <Image
@@ -57,18 +60,16 @@ export function Frame({
       {label}
     </a>
   ));
-  const links = ["", "/products", "/story", "/plans", "/members", "/faq"].map((v, i) => i === 1 ? (
-    <span className="catalog-nav" key={v}>
-      <a href={home} aria-current="location">{text[i]}</a>
+  const links = text.slice(0, 6).map((label, i) => i === 1 ? (
+    <span className="catalog-nav" key={label}>
+      <a href={home} aria-current="location">{label}</a>
       <details>
         <summary aria-label={all}>▾</summary>
         <div>{directory}</div>
       </details>
     </span>
   ) : (
-    <a key={v} href={href("/" + locale + v)}>
-      {text[i]}
-    </a>
+    <span key={label} className="static-label">{label}</span>
   ));
   return (
     <>
@@ -96,18 +97,15 @@ export function Frame({
           {logo}
           <p>{info.description}</p>
         </div>
-        {[
-          [0, 7, 1],
-          [7, 10, 8],
-          [10, 14, 6],
-          [14, 18, 7],
-        ].map(([start, end, label]) => (
-          <div key={start}>
-            <strong>{text[label]}</strong>
-            {start === 0 ? directory : info.links.slice(start, end).map(([title, url]) => (
-              <a key={url} href={href(url)}>
-                {title}
-              </a>
+        <div>
+          <strong>{text[1]}</strong>
+          {directory}
+        </div>
+        {footerSections.map(({ heading, items }) => (
+          <div key={heading}>
+            <strong>{heading}</strong>
+            {items.map((title) => (
+              <span key={title} className="static-label">{title}</span>
             ))}
           </div>
         ))}
