@@ -1,6 +1,6 @@
 {
   "PRD-01": {
-    "src": "/assets/tablet-detail/generated/tablet-active-story-time-back-muted-20261001.png"
+    "src": "/product-assets/library/studio-PRD-01.webp"
   },
   "PRD-02": {
     "src": "/product-assets/library/hd-zh-hant-care.webp"
@@ -12,13 +12,13 @@
     "src": "/assets/nest-detail/generated/nest-family-kitchen-v2.png"
   },
   "PRD-05": {
-    "src": "/product-assets/library/intro-116.webp"
+    "src": "/product-assets/library/studio-PRD-05.webp"
   },
   "PRD-06": {
     "src": "/product-assets/library/concept-toy-0.webp"
   },
   "PRD-07": {
-    "src": "/assets/print-detail/scenes-wide-20261201/bookshelf.webp"
+    "src": "/product-assets/library/studio-PRD-07.webp"
   },
   "ACC-01-CARD": {
     "src": "/product-assets/library/concept-pouch-0.webp"
@@ -33,27 +33,26 @@
     "src": "/product-assets/library/concept-cards-2.webp"
   },
   "TAB-G01": {
-    "src": "/product-assets/library/deck-9.webp",
+    "src": "/product-assets/library/studio-TAB-G01.webp",
     "contain": true
   },
   "TAB-G02": {
-    "src": "/assets/tablet-detail/original-20260915/tablet-three-quarter-transparent.png",
+    "src": "/product-assets/library/studio-TAB-G02.webp",
     "contain": true
   },
   "TAB-G03": {
-    "src": "/assets/tablet-detail/branching-20261201/forest-tablet.png",
+    "src": "/product-assets/library/studio-TAB-G03.webp",
     "contain": true
   },
   "TAB-G04": {
-    "src": "/assets/tablet-detail/original-20260915/tablet-hero-original-transparent.png",
+    "src": "/product-assets/library/studio-TAB-G04.webp",
     "contain": true
   },
   "TAB-B01": {
     "src": "/product-assets/library/concept-family-0.webp"
   },
   "TAB-B02": {
-    "src": "/product-assets/library/deck-251.webp",
-    "contain": true
+    "src": "/product-assets/library/studio-TAB-B02.webp"
   },
   "TAB-B03": {
     "src": "/product-assets/library/concept-family-1.webp"
@@ -95,7 +94,7 @@
     "contain": true
   },
   "OLA-G03": {
-    "src": "/product-assets/library/deck-220.webp",
+    "src": "/product-assets/library/studio-OLA-G03.webp",
     "contain": true
   },
   "OLA-G04": {
@@ -148,11 +147,12 @@
     "contain": true
   },
   "OGO-G03": {
-    "src": "/assets/ola-go-detail/videos-20261201/dock-transparent.png",
+    "src": "/product-assets/library/studio-OGO-G03.webp",
     "contain": true
   },
   "OGO-G04": {
-    "src": "/assets/product-scenes-20261103/olago-avatar-display.webp"
+    "src": "/product-assets/library/studio-OGO-G04.webp",
+    "contain": true
   },
   "OGO-B01a": {
     "src": "/assets/ola-go-detail/generated/ola-go-weather-walk-v2.png"
@@ -176,8 +176,7 @@
     "src": "/product-assets/library/concept-learn-3.webp"
   },
   "OGO-B06": {
-    "src": "/assets/product-scenes-20261103/olago-avatar-display.webp",
-    "contain": true
+    "src": "/product-assets/library/studio-OGO-B06.webp"
   },
   "OGO-B07": {
     "src": "/product-assets/library/deck-26.webp"
@@ -194,15 +193,15 @@
     "contain": true
   },
   "ORB-G02": {
-    "src": "/assets/web/nest15-oak-front.webp",
+    "src": "/assets/web/nest15-oak-angle.webp",
     "contain": true
   },
   "ORB-G03": {
-    "src": "/assets/web/nest15-rear.webp",
+    "src": "/assets/web/nest15-walnut-angle.webp",
     "contain": true
   },
   "ORB-G04": {
-    "src": "/product-assets/library/deck-118.webp",
+    "src": "/assets/web/nest15-black-angle.webp",
     "contain": true
   },
   "ORB-B01": {
@@ -218,8 +217,7 @@
     "src": "/product-assets/library/concept-family-2.webp"
   },
   "ORB-B03": {
-    "src": "/assets/orb-detail/checkin-video-20261208/checkin-poster.png",
-    "contain": true
+    "src": "/product-assets/library/studio-ORB-B03.webp"
   },
   "ORB-B04": {
     "src": "/product-assets/library/intro-103.webp"
@@ -237,22 +235,24 @@
     "contain": true
   },
   "BND-G03": {
-    "src": "/product-assets/library/intro-117.webp"
+    "src": "/product-assets/library/studio-BND-G03.webp",
+    "contain": true
   },
   "BND-G04": {
-    "src": "/product-assets/library/intro-116.webp"
+    "src": "/product-assets/library/studio-BND-G04.webp",
+    "contain": true
   },
   "BND-B01": {
-    "src": "/product-assets/library/hd-concept-band-0.webp"
+    "src": "/product-assets/library/studio-BND-B01.webp"
   },
   "BND-B02": {
-    "src": "/product-assets/library/hd-concept-band-1.webp"
+    "src": "/product-assets/library/studio-BND-B02.webp"
   },
   "BND-B03": {
-    "src": "/product-assets/library/concept-band-2.webp"
+    "src": "/product-assets/library/studio-BND-B03.webp"
   },
   "BND-B04": {
-    "src": "/product-assets/library/concept-band-3.webp"
+    "src": "/product-assets/library/studio-BND-B04.webp"
   },
   "BND-S01": {
     "src": "/assets/web/nest15-oak-angle.webp",
@@ -288,25 +288,28 @@
     "contain": true
   },
   "PRT-G02": {
-    "src": "/assets/print-detail/consistent-20260907/craft.webp"
+    "src": "/product-assets/library/studio-PRT-G02.webp",
+    "contain": true
   },
   "PRT-G03": {
-    "src": "/assets/print-detail/videos-20261201/imagime-story-r2-poster.png"
+    "src": "/product-assets/library/studio-PRT-G03.webp",
+    "contain": true
   },
   "PRT-G04": {
-    "src": "/assets/print-detail/scenes-16x9-20261201/pages.webp"
+    "src": "/product-assets/library/studio-PRT-G04.webp",
+    "contain": true
   },
   "PRT-B01": {
-    "src": "/assets/print-detail/scenes-wide-20261201/tablet-book.webp"
+    "src": "/product-assets/library/studio-PRT-B01.webp"
   },
   "PRT-B02": {
-    "src": "/product-assets/library/deck-32.webp"
+    "src": "/product-assets/library/studio-PRT-B02.webp"
   },
   "PRT-B03": {
-    "src": "/assets/print-detail/scenes-wide-20261201/bookshelf.webp"
+    "src": "/product-assets/library/studio-PRT-B03.webp"
   },
   "PRT-B04": {
-    "src": "/assets/print-detail/consistent-20260907/gift.webp"
+    "src": "/product-assets/library/studio-PRT-B04.webp"
   },
   "PRT-S01": {
     "src": "/assets/home-products-refined-20260907/tablet-pair.webp",

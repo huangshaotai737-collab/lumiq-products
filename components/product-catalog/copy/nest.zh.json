@@ -41,6 +41,14 @@
             {"kind": "variant", "tag": "button", "index": 1, "label": "原木色", "children": [
               {"kind": "swatch", "tag": "span", "variant": "swatch2"},
               {"kind": "variantName", "tag": "span", "text": "原木色"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "深色胡桃木", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "深色胡桃木"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "午夜黑", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "午夜黑"}
             ]}
           ]}
         ]},
@@ -185,7 +193,7 @@
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "顏色"},
-        {"kind": "definition", "tag": "span", "text": "白色、原木色"}
+        {"kind": "definition", "tag": "span", "text": "白色、原木色、深色胡桃木、午夜黑"}
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "行事曆"},

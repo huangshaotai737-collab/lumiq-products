@@ -41,6 +41,14 @@
             {"kind": "variant", "tag": "button", "index": 1, "label": "ナチュラルウッド", "children": [
               {"kind": "swatch", "tag": "span", "variant": "swatch2"},
               {"kind": "variantName", "tag": "span", "text": "ナチュラルウッド"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "ダークウォールナット", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "ダークウォールナット"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "ミッドナイトブラック", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "ミッドナイトブラック"}
             ]}
           ]}
         ]},
@@ -185,7 +193,7 @@
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "カラー"},
-        {"kind": "definition", "tag": "span", "text": "ホワイト・ナチュラルウッド"}
+        {"kind": "definition", "tag": "span", "text": "ホワイト・ナチュラルウッド・ダークウォールナット・ミッドナイトブラック"}
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "カレンダー"},

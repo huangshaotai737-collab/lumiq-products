@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement, useState, type ReactNode } from "react";
+import { createElement, useMemo, useState, type ReactNode } from "react";
 import Image from "next/image";
 import FriendsChart from "./FriendsChart";
 import library from "./media.json";
@@ -45,6 +45,26 @@ type Asset = {
   variants?: Record<string, string>;
 };
 const defaults: Record<string, Asset> = library;
+const productShots: Record<string, string> = {
+  "PRD-01": "TAB-G01", "PRD-02": "OLA-G01", "PRD-03": "OGO-G04",
+  "PRD-04": "ORB-G02", "PRD-05": "BND-G04", "PRD-06": "TOY-G01", "PRD-07": "PRT-G01",
+};
+
+// A wide recommendation has room for a product collection, not a 7:1 crop of the cover photo.
+function ProductStrip({ toy, files }: { toy: boolean; files: Props["files"] }) {
+  const shots = toy
+    ? ["TOY-G03", "TOY-G02", "TOY-G01", "TOY-G04", "KABI", "BRAVE"]
+    : ["PRT-G04", "PRT-G03", "PRT-G01"];
+  return (
+    <span className="product-strip" data-series={toy ? "toy" : "print"} aria-hidden="true">
+      {shots.map((id) => (
+        <span key={id}>
+          <Image unoptimized fill alt="" src={files[id] ?? defaults[id]?.src ?? defaults["TOY-G01"].variants![id]} />
+        </span>
+      ))}
+    </span>
+  );
+}
 
 const kids = new Set(["tablet", "toy", "print"]);
 function visible(product: string, filter: number) {
@@ -59,8 +79,11 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
   const [selection, setSelection] = useState(0);
   const [qty, setQty] = useState(1);
 
-  const [optionName, setOptionName] = useState("");
-  const [galleryBackground, setGalleryBackground] = useState("");
+  const options = useMemo(() => blocks.flatMap(function collect(b): string[] {
+    return b.kind === "variant" ? [b.label ?? ""] : (b.children?.flatMap(collect) ?? []);
+  }), [blocks]);
+  const currentOption = page === "nest" ? thumb : selection;
+  const optionName = options[currentOption] ?? "";
 
   const prefix = "/" + (zh ? "zh-hant" : lang);
 
@@ -70,9 +93,11 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
     if (kind === "accessoriesGrid" && filter !== 3) return null;
     const id = b.product ?? context.product;
     const media = kind === "mainImage" ? b.media?.replace(/1$/, String(thumb + 1)) : b.media;
-    const asset = media && !files[media] ? defaults[media] : undefined;
-    const selected = asset?.variants?.[optionName];
-    const source = media ? (files[media] ?? selected ?? asset?.src) : undefined;
+    const shot = kind === "relatedImage" && media ? productShots[media] : undefined;
+    const sourceId = shot ?? media;
+    const asset = sourceId ? defaults[sourceId] : undefined;
+    const selected = kind === "mainImage" ? asset?.variants?.[optionName] : undefined;
+    const source = sourceId ? (files[sourceId] ?? selected ?? asset?.src) : undefined;
     const props = {
       "data-kind": kind,
       "data-layout": b.variant ?? kind,
@@ -80,7 +105,8 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
       "data-asset": media,
       "data-fit": asset ? (asset.contain ? "contain" : "cover") : undefined,
       "aria-hidden": b.decorative || undefined,
-      style: kind === "mainImage" && galleryBackground ? { backgroundImage: galleryBackground } : undefined,
+      "data-shot": shot,
+      "data-finish": page === "nest" && kind === "variant" ? index : undefined,
       "aria-label": b.label,
     };
     let value: ReactNode = b.text;
@@ -89,6 +115,7 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
     if (kind === "count") value = thumb + 1 + " / 4";
     if (kind === "brief" && b.text?.includes("-G01")) value = b.text.replace("-G01", "-G0" + (thumb + 1));
     if (kind === "variantLabel" && optionName) value = b.text?.replace(/(: |：).+$/, "$1" + optionName);
+    if (kind === "videoCaption") value = b.text?.replace(/^VIDEO PLACEHOLDER · /, "");
     const children = b.children?.map((part, i) => render(part, i, { product: id }));
     let body: ReactNode = (
       <>
@@ -96,7 +123,9 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
         {children}
       </>
     );
-    if (media && !source && (media === "TOY-B01" || media === "TAB-B06")) {
+    if (kind === "relatedImage" && ((page === "print" && media === "PRD-06") || (page !== "print" && media === "PRD-07"))) {
+      body = <ProductStrip toy={page === "print"} files={files} />;
+    } else if (media && !source && (media === "TOY-B01" || media === "TAB-B06")) {
       body = <FriendsChart lang={lang} toy={media === "TOY-B01"} />;
     } else if (media && source) {
       body = (
@@ -155,16 +184,7 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
           {value}
         </button>
       );
-    if (kind === "consent")
-      return (
-        <p key={key} {...props}>
-          {ja
-            ? "プレビューでは登録できません。"
-            : zh
-              ? "預覽版暫不開放登記。"
-              : "Registration is disabled in this preview."}
-        </p>
-      );
+    if (kind === "consent") return null;
     if (kind === "vip")
       return (
         <a key={key} {...props} href={b.to} target="_blank" rel="noopener noreferrer">
@@ -196,9 +216,9 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
           key={key}
           {...props}
           aria-pressed={thumb === index}
-          onClick={(e) => {
+          onClick={() => {
             setThumb(index);
-            setGalleryBackground(getComputedStyle(e.currentTarget).backgroundImage);
+            if (page === "toy") setSelection([0, 2, 1, 5][index]);
           }}
         >
           {body}
@@ -209,17 +229,14 @@ export default function Catalog({ page, lang, blocks, files }: Props) {
         <button
           key={key}
           {...props}
-          aria-pressed={selection === index}
+          aria-pressed={currentOption === index}
           onClick={() => {
-            setSelection(index);
-            setOptionName(b.label ?? "");
             if (page === "toy") {
+              setSelection(index);
               // KABI and BRAVE share the first gallery slot with LUMI.
               setThumb([0, 2, 1, 0, 0, 3][index]);
-              setGalleryBackground("");
             } else if (page === "nest") {
               setThumb(index);
-              setGalleryBackground("");
             }
           }}
         >

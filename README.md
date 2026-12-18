@@ -25,4 +25,4 @@
 | Toy | TOY-V01.mp4 |
 | Print | PRT-V01.mp4 |
 
-library 下名称以 concept- 或 hd- 开头的图片含 AI 生成或重绘内容，产品细节、屏幕文字等以品牌方最终素材为准。Friends 配件入口为 /ja/products/friends，替换语言前缀可切换到其他语言。
+library 下名称以 concept-、hd- 或 studio- 开头的图片含 AI 生成或重绘内容，产品细节、屏幕文字等以品牌方最终素材为准。Friends 配件入口为 /ja/products/friends，替换语言前缀可切换到其他语言。

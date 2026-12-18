@@ -41,6 +41,14 @@
             {"kind": "variant", "tag": "button", "index": 1, "label": "Natural Wood", "children": [
               {"kind": "swatch", "tag": "span", "variant": "swatch2"},
               {"kind": "variantName", "tag": "span", "text": "Natural Wood"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 2, "label": "Dark Walnut", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "Dark Walnut"}
+            ]},
+            {"kind": "variant", "tag": "button", "index": 3, "label": "Midnight Black", "children": [
+              {"kind": "swatch", "tag": "span", "variant": "swatch2"},
+              {"kind": "variantName", "tag": "span", "text": "Midnight Black"}
             ]}
           ]}
         ]},
@@ -185,7 +193,7 @@
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "Colors"},
-        {"kind": "definition", "tag": "span", "text": "White, Natural Wood"}
+        {"kind": "definition", "tag": "span", "text": "White, Natural Wood, Dark Walnut, Midnight Black"}
       ]},
       {"kind": "spec", "tag": "div", "children": [
         {"kind": "term", "tag": "span", "text": "Calendar"},
