@@ -254,6 +254,9 @@
   filter: drop-shadow(0 9px 8px #15203515);
 }
 .lq-catalog [data-kind="thumbnail"][data-fit] > img { filter: none; }
+/* Compensate for the transparent margin around the reviewed tablet pair. */
+.lq-catalog [data-asset="TAB-G01"] { --zoom: 1.2; --dx: -5%; }
+.lq-catalog [data-shot="TAB-G01"] > img { transform: translateX(-5%) scale(1.2); }
 .lq-catalog [data-asset="OLA-G04"] { --zoom: 1.09; }
 .lq-catalog [data-asset="BND-G02"] { --dx: -3%; }
 .lq-catalog [data-asset="BND-G04"] { --zoom: .95; }
